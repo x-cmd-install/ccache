@@ -14,11 +14,11 @@ x install ccache
 
 ## Code insight
 
-Total: **97,496** lines of code across **202** files in the top 5 languages.
+Total: **97,501** lines of code across **202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 29,868 | 3,714 | 4,960 | 118 |
+| Cpp | 29,873 | 3,714 | 4,961 | 118 |
 | AssemblyGAS | 19,742 | 0 | 49 | 8 |
 | Bash | 9,760 | 1,017 | 2,449 | 61 |
 | Assembly | 8,836 | 6 | 59 | 4 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.14.3` (2026-11-08)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-11-28
 - **Assets in release**: 42
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 525 · **Open PRs**: 19 · **Closed issues**: 645 · **Open issues**: 57 · **Commits**: 5438
+- **Releases**: 107 · **Merged PRs**: 526 · **Open PRs**: 18 · **Closed issues**: 646 · **Open issues**: 56 · **Commits**: 5439
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 9 | 7 | 3 | 7 | 37 |
-| last60d | 2026-09-29 | 2 | 18 | 10 | 8 | 8 | 73 |
-| 90d | 2026-08-30 | 3 | 23 | 14 | 14 | 10 | 94 |
-| last180d | 2026-06-01 | 4 | 38 | 17 | 32 | 14 | 177 |
-| 360d | 2025-12-03 | 12 | 59 | 18 | 64 | 17 | 333 |
-| last720d | 2024-12-08 | 19 | 93 | 18 | 105 | 25 | 617 |
+| 30d | 2026-10-30 | 1 | 10 | 6 | 4 | 6 | 21 |
+| last60d | 2026-09-30 | 2 | 18 | 9 | 9 | 7 | 70 |
+| 90d | 2026-08-31 | 3 | 23 | 13 | 15 | 9 | 94 |
+| last180d | 2026-06-02 | 4 | 39 | 16 | 33 | 13 | 175 |
+| 360d | 2025-12-04 | 12 | 60 | 17 | 64 | 16 | 327 |
+| last720d | 2024-12-09 | 19 | 94 | 17 | 106 | 24 | 618 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:53:22Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:05:56Z._
