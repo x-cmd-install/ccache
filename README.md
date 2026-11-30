@@ -14,13 +14,13 @@ x install ccache
 
 ## Code insight
 
-Total: **97,501** lines of code across **202** files in the top 5 languages.
+Total: **97,792** lines of code across **202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 29,873 | 3,714 | 4,961 | 118 |
-| AssemblyGAS | 19,742 | 0 | 49 | 8 |
-| Bash | 9,760 | 1,017 | 2,449 | 61 |
+| Cpp | 30,055 | 3,721 | 4,974 | 118 |
+| AssemblyGAS | 19,744 | 0 | 49 | 8 |
+| Bash | 9,854 | 1,026 | 2,475 | 61 |
 | Assembly | 8,836 | 6 | 59 | 4 |
 | CHeader | 8,738 | 1,025 | 1,168 | 11 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.14.3` (2026-11-08)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 3,018 · **Forks**: 616 · **Open issues**: 702 · **Contributors**: 211
+- **Stars**: 3,021 · **Forks**: 616 · **Open issues**: 702 · **Contributors**: 213
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 526 · **Open PRs**: 18 · **Closed issues**: 646 · **Open issues**: 56 · **Commits**: 5439
+- **Releases**: 107 · **Merged PRs**: 528 · **Open PRs**: 16 · **Closed issues**: 648 · **Open issues**: 54 · **Commits**: 5455
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 10 | 6 | 4 | 6 | 21 |
-| last60d | 2026-09-30 | 2 | 18 | 9 | 9 | 7 | 70 |
-| 90d | 2026-08-31 | 3 | 23 | 13 | 15 | 9 | 94 |
-| last180d | 2026-06-02 | 4 | 39 | 16 | 33 | 13 | 175 |
-| 360d | 2025-12-04 | 12 | 60 | 17 | 64 | 16 | 327 |
-| last720d | 2024-12-09 | 19 | 94 | 17 | 106 | 24 | 618 |
+| 30d | 2026-10-31 | 1 | 12 | 4 | 6 | 4 | 37 |
+| last60d | 2026-10-01 | 2 | 20 | 6 | 11 | 5 | 86 |
+| 90d | 2026-09-01 | 3 | 25 | 11 | 17 | 7 | 110 |
+| last180d | 2026-06-03 | 4 | 41 | 14 | 35 | 11 | 191 |
+| 360d | 2025-12-05 | 12 | 62 | 15 | 65 | 14 | 343 |
+| last720d | 2024-12-10 | 19 | 96 | 15 | 108 | 22 | 634 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:05:56Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:11:52Z._
