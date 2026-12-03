@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 14 | 4 | 8 | 2 | 44 |
-| last60d | 2026-10-02 | 3 | 21 | 6 | 12 | 3 | 93 |
-| 90d | 2026-09-02 | 4 | 27 | 10 | 19 | 4 | 117 |
-| last180d | 2026-06-04 | 5 | 43 | 14 | 37 | 9 | 198 |
-| 360d | 2025-12-06 | 13 | 64 | 15 | 67 | 12 | 350 |
-| last720d | 2024-12-11 | 20 | 98 | 15 | 110 | 20 | 641 |
+| 30d | 2026-11-03 | 2 | 13 | 4 | 7 | 2 | 44 |
+| last60d | 2026-10-04 | 3 | 20 | 5 | 11 | 3 | 93 |
+| 90d | 2026-09-04 | 4 | 27 | 9 | 19 | 4 | 117 |
+| last180d | 2026-06-06 | 5 | 40 | 14 | 36 | 9 | 198 |
+| 360d | 2025-12-08 | 13 | 64 | 15 | 67 | 12 | 350 |
+| last720d | 2024-12-13 | 20 | 94 | 15 | 108 | 20 | 641 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:34:28Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:12:33Z._
