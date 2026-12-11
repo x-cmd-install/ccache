@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2249858,
       "digest": "sha256:de1429cbcd37d761c5b01153aa99f6f7df7b9a6796d0bd6661bea72782954c72",
-      "download_count": 2851,
+      "download_count": 3932,
       "created_at": "2026-11-30T20:21:55Z",
       "updated_at": "2026-11-30T20:21:55Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1772627,
       "digest": "sha256:03e7145f444b74be668ab85b71810ab8b561fb48f12aa2e7703b090d2f3aed00",
-      "download_count": 108,
+      "download_count": 125,
       "created_at": "2026-11-30T20:21:55Z",
       "updated_at": "2026-11-30T20:21:55Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-glibc.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1221672,
       "digest": "sha256:c39dee23d2c9f65d1cfff62d44d93511d7f618978b4b436da806b137fe9799b4",
-      "download_count": 225,
+      "download_count": 262,
       "created_at": "2026-11-30T20:21:55Z",
       "updated_at": "2026-11-30T20:21:55Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-glibc.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2053339,
       "digest": "sha256:9d0232495e07dc10ba498b33a3650db339b8970ed022f254af6d8270250be490",
-      "download_count": 1425,
+      "download_count": 1938,
       "created_at": "2026-11-30T20:21:55Z",
       "updated_at": "2026-11-30T20:21:56Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-musl-static.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 341,
       "digest": "sha256:e63396661203a8996e55a6f6b5de7fff5fe30e38edadf8e463fbe20f00126e21",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-11-30T20:21:55Z",
       "updated_at": "2026-11-30T20:21:56Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-musl-static.tar.gz.minisig"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1440588,
       "digest": "sha256:d8b20d0a43eba8c22b83c6a22ab5f752493f9daf510fc5c1439231ec622b36fb",
-      "download_count": 86,
+      "download_count": 94,
       "created_at": "2026-11-30T20:21:56Z",
       "updated_at": "2026-11-30T20:21:56Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-musl-static.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 341,
       "digest": "sha256:9d65da13b0716446b9362323a95906a7e2c951368062f2872ab5085d50bf8827",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-11-30T20:21:56Z",
       "updated_at": "2026-11-30T20:21:56Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-musl-static.tar.xz.minisig"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1694416,
       "digest": "sha256:ec96350ce9f17ddab6092a91d80e4044eb5505a43b7d36b62c0827456769a504",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-30T20:21:57Z",
       "updated_at": "2026-11-30T20:21:57Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-riscv64-musl-static.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 341,
       "digest": "sha256:b2e03e82d26d84419ded3e217641516e946cdb1b947e02ab7b42efe4da33afef",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-30T20:21:57Z",
       "updated_at": "2026-11-30T20:21:57Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-riscv64-musl-static.tar.xz.minisig"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 333,
       "digest": "sha256:32b67011348ee0ab627996e4b54e0da41e2281736cdb81ea3e6be80aa285ca4a",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-30T20:21:57Z",
       "updated_at": "2026-11-30T20:21:57Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-s390x-glibc.tar.gz.minisig"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1704808,
       "digest": "sha256:f8cf6cbb882f9897e294aa1af68d6f170f97b4360ad154acbe8cacb1708b0189",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:58Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-s390x-musl-static.tar.xz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 339,
       "digest": "sha256:195c4763067eeffe9eec9fce533d1cbfea4a905e39071a773de41075dd3b726d",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:58Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-s390x-musl-static.tar.xz.minisig"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 1824244,
       "digest": "sha256:239cfd2344a3de92629c7a517fea55f6d81f72bfcfae16075e6415628a57202a",
-      "download_count": 1352,
+      "download_count": 1685,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:58Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-glibc.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 334,
       "digest": "sha256:f7ac4680c29f21c3117390a64e3594941af62cb6d24089f93eee7f83060bf290",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:58Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-glibc.tar.gz.minisig"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 1359440,
       "digest": "sha256:dbc51b98cf6813a9c46b410d1859a010043a20e161f762e483079f87af6f34ba",
-      "download_count": 4142,
+      "download_count": 4749,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-glibc.tar.xz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 334,
       "digest": "sha256:77dea0d51aa031e94c8477f48120e18923bcecb04a6170f9d37e86eb37d2f7cb",
-      "download_count": 31,
+      "download_count": 35,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-glibc.tar.xz.minisig"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 2133704,
       "digest": "sha256:0bc8e7d2f7f23a9c31d824955d51e6b61eb4ffbe32ae2615696769d87c3a07a2",
-      "download_count": 6235,
+      "download_count": 7125,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-musl-static.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 340,
       "digest": "sha256:b72d15ed14c08f7fccda23f17ebbfa8e8852686f8a9041bf17753729cbc94ee2",
-      "download_count": 27,
+      "download_count": 29,
       "created_at": "2026-11-30T20:21:58Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-musl-static.tar.gz.minisig"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 1604700,
       "digest": "sha256:fd8e69ccb112308b60e4d2af96dab4f862f92118d115a10510bd6bfd8f52285b",
-      "download_count": 1735,
+      "download_count": 1981,
       "created_at": "2026-11-30T20:21:59Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-musl-static.tar.xz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 340,
       "digest": "sha256:a9e9f37c6e3409193340a69db0df835bef8e054e79241cbbed237a7cdef59f34",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-11-30T20:21:59Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-x86_64-musl-static.tar.xz.minisig"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 1324731,
       "digest": "sha256:e69a95ddc9772eb14dda60fd1e0cbb7b4b16f8a92f130654139f7f3edebc2b15",
-      "download_count": 1628,
+      "download_count": 1964,
       "created_at": "2026-11-30T20:21:59Z",
       "updated_at": "2026-11-30T20:21:59Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-aarch64.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 1864208,
       "digest": "sha256:e3084bd3660319dd27d561edb95e33a926b11ca1617985ea50ed8a2ec24fe80e",
-      "download_count": 37174,
+      "download_count": 42172,
       "created_at": "2026-11-30T20:21:59Z",
       "updated_at": "2026-11-30T20:22:00Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-x86_64.zip"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 327,
       "digest": "sha256:777cd4f09442a8c26f755ac414957acbba22782725d9728773ec57f71ad696b8",
-      "download_count": 49,
+      "download_count": 74,
       "created_at": "2026-11-30T20:21:59Z",
       "updated_at": "2026-11-30T20:22:00Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-windows-x86_64.zip.minisig"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 788951,
       "digest": "sha256:8363eae5113ba3d11671fc71ef12f80bcd4c7fa68b5caf9a3ac184f8b9c03da1",
-      "download_count": 430,
+      "download_count": 545,
       "created_at": "2026-11-30T20:22:00Z",
       "updated_at": "2026-11-30T20:22:00Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 315,
       "digest": "sha256:e98cbdf8ff28edad6fde8aa822dfe53ae5ef08c14ac0ae94a82c1943dbb0de46",
-      "download_count": 33,
+      "download_count": 36,
       "created_at": "2026-11-30T20:22:00Z",
       "updated_at": "2026-11-30T20:22:00Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.gz.minisig"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 573540,
       "digest": "sha256:0f07db5da857f9aec867069799f643c8c44f11318521bfcaeb5633159f57310b",
-      "download_count": 4431,
+      "download_count": 5785,
       "created_at": "2026-11-30T20:22:00Z",
       "updated_at": "2026-11-30T20:22:00Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 315,
       "digest": "sha256:66387a05a924d594654b8e5bdf2ff0141bfb4e67baf6f960f7d3592687dfd190",
-      "download_count": 39,
+      "download_count": 42,
       "created_at": "2026-11-30T20:22:00Z",
       "updated_at": "2026-11-30T20:22:00Z",
       "browser_download_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz.minisig"
