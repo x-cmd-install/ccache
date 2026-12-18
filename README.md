@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,038 · **Forks**: 619 · **Open issues**: 705 · **Contributors**: 213
+- **Stars**: 3,037 · **Forks**: 620 · **Open issues**: 705 · **Contributors**: 213
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 30 · **Closed issues**: 650 · **Open issues**: 55 · **Commits**: 5464
+- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 31 · **Closed issues**: 650 · **Open issues**: 55 · **Commits**: 5464
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 6 | 15 | 3 | 3 | 32 |
-| last60d | 2026-10-18 | 3 | 19 | 18 | 10 | 5 | 74 |
-| 90d | 2026-09-18 | 4 | 26 | 22 | 14 | 6 | 103 |
-| last180d | 2026-06-20 | 5 | 40 | 28 | 35 | 12 | 200 |
-| 360d | 2025-12-22 | 13 | 64 | 29 | 65 | 15 | 350 |
-| last720d | 2024-12-27 | 20 | 93 | 29 | 104 | 23 | 643 |
+| 30d | 2026-11-18 | 1 | 6 | 16 | 2 | 3 | 32 |
+| last60d | 2026-10-19 | 2 | 19 | 19 | 9 | 5 | 74 |
+| 90d | 2026-09-19 | 4 | 26 | 23 | 14 | 6 | 103 |
+| last180d | 2026-06-21 | 5 | 39 | 29 | 35 | 12 | 200 |
+| 360d | 2025-12-23 | 13 | 64 | 30 | 65 | 15 | 350 |
+| last720d | 2024-12-28 | 20 | 93 | 30 | 104 | 23 | 643 |
 
 ## Release assets
 
@@ -112,6 +112,25 @@ Lowest-scoring checks:
 | [ccache-4.14.4.tar.xz](https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz) | 560.1 KiB | `other` |
 | [ccache-4.14.4.tar.xz.minisig](https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz.minisig) | 315 B | `other` |
 
+## Distribution status
+
+Reported by **181** distros on [repology.org](https://repology.org/project/ccache). **38** are ✅ on the latest upstream release, **121** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.14.4` | ✅ latest |
+| Debian 14 | `4.14.3` | ⚠️ outdated |
+| Debian 13 | `4.11.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.12.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9.1` | ⚠️ outdated |
+| Arch | `4.14.1` | ⚠️ outdated |
+| Homebrew | `4.14.4` | ✅ latest |
+| Fedora rawhide | `4.14.4` | ✅ latest |
+| Nix unstable | `4.14.4` | ✅ latest |
+| Void | `4.14.1` | ⚠️ outdated |
+| Alpine edge | `4.13.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.14.4` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ccache` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -121,4 +140,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:36:11Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:04:32Z._
