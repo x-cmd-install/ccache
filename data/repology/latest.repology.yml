@@ -1,24 +1,43 @@
-- repo: homebrew
-  srcname: ccache
-  visiblename: ccache
-  version: 4.14.4
-  origversion: null
-  status: newest
-  summary: Object-file caching compiler wrapper
-- repo: ibmi
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: ccache
   binnames:
     - ccache
   visiblename: ccache
-  version: 3.2.7
-  origversion: 3.2.7-3
+  version: 4.11.2
+  origversion: 4.11.2-2
   status: outdated
-  summary: compiler cache which speeds up recompilation
-  licenses:
-    - GPL-3.0-or-later
+  maintainers:
+    - joel@debian.org
   categories:
-    - Unspecified
-- repo: kali_rolling
+    - devel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.8+really4.7.5
+  origversion: 4.8+really4.7.5-1
+  status: outdated
+  maintainers:
+    - joel@debian.org
+  categories:
+    - devel
+- repo: raspbian_stable
+  subrepo: main
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.11.2
+  origversion: 4.11.2-2
+  status: outdated
+  maintainers:
+    - joel@debian.org
+  categories:
+    - devel
+- repo: raspbian_testing
   subrepo: main
   srcname: ccache
   binnames:
@@ -31,39 +50,17 @@
     - joel@debian.org
   categories:
     - devel
-- repo: kiss_main
-  subrepo: extra
-  srcname: ccache
-  visiblename: ccache
-  version: 4.14.4
-  origversion: null
-  status: newest
-  maintainers:
-    - owen@owenrafferty.com
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: apertis_v2026
+  subrepo: v2026/development
   srcname: ccache
   binnames:
     - ccache
   visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1
+  version: 4.11.2
+  origversion: 4.11.2-2+apertis0
   status: outdated
   maintainers:
     - joel@debian.org
-  categories:
-    - devel
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ccache
-  binname: ccache
-  visiblename: ccache
-  version: 4.14.1
-  origversion: 4.14.1-1
-  status: outdated
-  summary: Compiler cache that speeds up recompilation by caching previous compilations
-  licenses:
-    - GPL-3.0-or-later
 - repo: adelie_current
   subrepo: system
   srcname: ccache
@@ -103,6 +100,17 @@
     - djt@hxx.in
   licenses:
     - GPL-3.0+
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.8+really4.7.5
+  origversion: 4.8+really4.7.5-1+apertis0
+  status: outdated
+  maintainers:
+    - joel@debian.org
 - repo: aerynos
   srcname: ccache
   visiblename: ccache
@@ -242,6 +250,17 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.8+really4.7.5
+  origversion: 4.8+really4.7.5-1+apertis0
+  status: outdated
+  maintainers:
+    - joel@debian.org
 - repo: alpine_3_23
   subrepo: main
   srcname: ccache
@@ -401,39 +420,6 @@
   status: outdated
   maintainers:
     - joel@debian.org
-- repo: apertis_v2024
-  subrepo: v2024/development
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.8+really4.7.5
-  origversion: 4.8+really4.7.5-1+apertis0
-  status: outdated
-  maintainers:
-    - joel@debian.org
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.8+really4.7.5
-  origversion: 4.8+really4.7.5-1+apertis0
-  status: outdated
-  maintainers:
-    - joel@debian.org
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.11.2
-  origversion: 4.11.2-2+apertis0
-  status: outdated
-  maintainers:
-    - joel@debian.org
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: ccache
@@ -505,16 +491,16 @@
 - repo: chocolatey
   binname: ccache
   visiblename: ccache – a fast compiler cache
-  version: 4.14.3
+  version: 4.14.4.20261203
   origversion: null
-  status: outdated
+  status: untrusted
   summary: a fast compiler cache.
 - repo: chromebrew
   srcname: ccache
   visiblename: ccache
-  version: 4.14.3
+  version: 4.14.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Compiler cache that speeds up recompilation by caching previous compilations
   licenses:
     - GPL-3 and LGPL-3
@@ -644,9 +630,9 @@
   binnames:
     - ccache
   visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   maintainers:
     - joel@debian.org
   categories:
@@ -686,6 +672,19 @@
   version: "4.2"
   origversion: 4.2-1
   status: outdated
+  maintainers:
+    - joel@debian.org
+  categories:
+    - devel
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   maintainers:
     - joel@debian.org
   categories:
@@ -755,22 +754,6 @@
   categories:
     - dev-util
 - repo: fedora_40
-  subrepo: release
-  srcname: ccache
-  binnames:
-    - ccache
-    - ccache-debuginfo
-    - ccache-debugsource
-  visiblename: ccache
-  version: 4.8.3
-  origversion: 4.8.3-3.fc40
-  status: legacy
-  summary: C/C++ compiler cache
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: ccache
   binnames:
@@ -784,6 +767,22 @@
   summary: C/C++ compiler cache
   licenses:
     - GPL-3.0-or-later AND Apache-2.0 AND BSL-1.0 AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: ccache
+  binnames:
+    - ccache
+    - ccache-debuginfo
+    - ccache-debugsource
+  visiblename: ccache
+  version: 4.8.3
+  origversion: 4.8.3-3.fc40
+  status: legacy
+  summary: C/C++ compiler cache
+  licenses:
+    - GPLv3+
   categories:
     - Unspecified
 - repo: fedora_41
@@ -856,13 +855,6 @@
     - GPL-3.0-or-later AND Apache-2.0 AND BSL-1.0 AND MIT
   categories:
     - Unspecified
-- repo: homebrew
-  srcname: ccache
-  visiblename: ccache
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Object-file caching compiler wrapper
 - repo: fedora_rawhide
   subrepo: development
   srcname: ccache
@@ -939,6 +931,17 @@
     - GPL-3+ || ( CC0-1.0 Apache-2.0 ) elibc_mingw? ( LGPL-3 ISC PSF-2 )
   categories:
     - dev-util
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: ccache
+  binname: ccache
+  visiblename: ccache
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
+  summary: A compiler cache
+  licenses:
+    - spdx:GPL-3.0-or-later
 - repo: gentoo
   srcname: dev-util/ccache
   visiblename: dev-util/ccache
@@ -977,6 +980,55 @@
   status: outdated
   categories:
     - dev-util
+- repo: homebrew
+  srcname: ccache
+  visiblename: ccache
+  version: 4.14.4
+  origversion: null
+  status: newest
+  summary: Object-file caching compiler wrapper
+- repo: homebrew
+  srcname: ccache
+  visiblename: ccache
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Object-file caching compiler wrapper
+- repo: ibmi
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 3.2.7
+  origversion: 3.2.7-3
+  status: outdated
+  summary: compiler cache which speeds up recompilation
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: kali_rolling
+  subrepo: main
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.14.3
+  origversion: 4.14.3-1
+  status: outdated
+  maintainers:
+    - joel@debian.org
+  categories:
+    - devel
+- repo: kiss_main
+  subrepo: extra
+  srcname: ccache
+  visiblename: ccache
+  version: 4.14.4
+  origversion: null
+  status: newest
+  maintainers:
+    - owen@owenrafferty.com
 - repo: liguros_stable
   srcname: dev-util/ccache
   visiblename: dev-util/ccache
@@ -1016,6 +1068,16 @@
     - GPL-3+ || ( CC0-1.0 Apache-2.0 ) Boost-1.0 CC0-1.0 elibc_mingw? ( LGPL-3 ISC PSF-2 )
   categories:
     - dev-util
+- repo: msys2_ucrt64
+  srcname: mingw-w64-ccache
+  binname: mingw-w64-ucrt-x86_64-ccache
+  visiblename: mingw-w64-ucrt-x86_64-ccache
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
+  summary: Compiler cache that speeds up recompilation by caching previous compilations (mingw-w64)
+  licenses:
+    - spdx:GPL-3.0-or-later
 - repo: liguros_develop
   srcname: dev-util/ccache
   visiblename: dev-util/ccache
@@ -1059,9 +1121,9 @@
   srcname: devel/ccache
   binname: ccache
   visiblename: ccache
-  version: 4.13.1
+  version: 4.14.4
   origversion: null
-  status: outdated
+  status: newest
   summary: object-file caching compiler wrapper
   maintainers:
     - ryandesign@macports
@@ -1090,9 +1152,9 @@
   binnames:
     - ccache
   visiblename: ccache
-  version: 4.14.2
-  origversion: 4.14.2-1.mga11
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1.mga11
+  status: newest
   summary: Compiler Cache
   licenses:
     - GPLv3+
@@ -1120,13 +1182,24 @@
   summary: Compiler cache that speeds up recompilation by caching previous compilations
   licenses:
     - GPL-3.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ccache
+  binname: ccache
+  visiblename: ccache
+  version: 4.14.1
+  origversion: 4.14.1-1
+  status: outdated
+  summary: Compiler cache that speeds up recompilation by caching previous compilations
+  licenses:
+    - GPL-3.0-or-later
 - repo: msys2_clang64
   srcname: mingw-w64-ccache
   binname: mingw-w64-clang-x86_64-ccache
   visiblename: mingw-w64-clang-x86_64-ccache
-  version: 4.14.3
-  origversion: 4.14.3-2
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   summary: Compiler cache that speeds up recompilation by caching previous compilations (mingw-w64)
   licenses:
     - spdx:GPL-3.0-or-later
@@ -1134,9 +1207,9 @@
   srcname: mingw-w64-ccache
   binname: mingw-w64-clang-aarch64-ccache
   visiblename: mingw-w64-clang-aarch64-ccache
-  version: 4.14.3
-  origversion: 4.14.3-2
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   summary: Compiler cache that speeds up recompilation by caching previous compilations (mingw-w64)
   licenses:
     - spdx:GPL-3.0-or-later
@@ -1145,30 +1218,9 @@
   srcname: mingw-w64-ccache
   binname: mingw-w64-x86_64-ccache
   visiblename: mingw-w64-x86_64-ccache
-  version: 4.14.3
-  origversion: 4.14.3-2
-  status: outdated
-  summary: Compiler cache that speeds up recompilation by caching previous compilations (mingw-w64)
-  licenses:
-    - spdx:GPL-3.0-or-later
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: ccache
-  binname: ccache
-  visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1
-  status: outdated
-  summary: A compiler cache
-  licenses:
-    - spdx:GPL-3.0-or-later
-- repo: msys2_ucrt64
-  srcname: mingw-w64-ccache
-  binname: mingw-w64-ucrt-x86_64-ccache
-  visiblename: mingw-w64-ucrt-x86_64-ccache
-  version: 4.14.3
-  origversion: 4.14.3-2
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   summary: Compiler cache that speeds up recompilation by caching previous compilations (mingw-w64)
   licenses:
     - spdx:GPL-3.0-or-later
@@ -1247,9 +1299,9 @@
 - repo: nix_unstable
   srcname: ccache
   visiblename: ccache
-  version: 4.14.3
+  version: 4.14.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Compiler cache for fast recompilation of C/C++ code
   maintainers:
     - kira.bruneau@pm.me
@@ -1489,9 +1541,9 @@
   binnames:
     - ccache
   visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   summary: Compiler Cache
   maintainers:
     - angrypenguinpoland@gmail.com
@@ -1543,9 +1595,9 @@
     - ccache-debuginfo
     - ccache-debugsource
   visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1.2
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1.1
+  status: newest
   summary: A Fast C/C++ Compiler Cache
   licenses:
     - GPL-3.0-or-later
@@ -1565,7 +1617,7 @@
   categories:
     - devel
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: ccache
   binnames:
     - ccache
@@ -1578,7 +1630,7 @@
   categories:
     - devel
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: ccache
   binnames:
     - ccache
@@ -1688,9 +1740,9 @@
 - repo: pld
   srcname: ccache
   visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1
-  status: outdated
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: ccache
@@ -1704,65 +1756,13 @@
     - joel@debian.org
   categories:
     - devel
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.11.2
-  origversion: 4.11.2-2
-  status: outdated
-  maintainers:
-    - joel@debian.org
-  categories:
-    - devel
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.8+really4.7.5
-  origversion: 4.8+really4.7.5-1
-  status: outdated
-  maintainers:
-    - joel@debian.org
-  categories:
-    - devel
-- repo: raspbian_stable
-  subrepo: main
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.11.2
-  origversion: 4.11.2-2
-  status: outdated
-  maintainers:
-    - joel@debian.org
-  categories:
-    - devel
-- repo: raspbian_testing
-  subrepo: main
-  srcname: ccache
-  binnames:
-    - ccache
-  visiblename: ccache
-  version: 4.14.3
-  origversion: 4.14.3-1
-  status: outdated
-  maintainers:
-    - joel@debian.org
-  categories:
-    - devel
 - repo: ravenports
   srcname: ccache
   binname: ccache
   visiblename: ccache
-  version: 4.14.3
+  version: 4.14.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast C/C++ compiler cache tool
   maintainers:
     - fallback-mnt-ravenports@repology
@@ -1936,9 +1936,9 @@
 - repo: spack
   srcname: ccache
   visiblename: ccache
-  version: 4.12.1
+  version: 4.14.4
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - haampie@spack
   licenses:
@@ -2138,8 +2138,21 @@
     - ccache
   visiblename: ccache
   version: 4.14.3
-  origversion: 4.14.3-1
+  origversion: 4.14.3-1build1
   status: outdated
+  maintainers:
+    - joel@debian.org
+  categories:
+    - universe/devel
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: ccache
+  binnames:
+    - ccache
+  visiblename: ccache
+  version: 4.14.4
+  origversion: 4.14.4-1
+  status: newest
   maintainers:
     - joel@debian.org
   categories:
@@ -2164,7 +2177,7 @@
   version: 4.14.4
   origversion: 4.14.4-1
   status: newest
-  summary: A fast compiler cache
+  summary: Compiler cache that speeds up recompilation by caching previous compilations
   maintainers:
     - wonkru-dev@proton.me
 - repo: wikidata
