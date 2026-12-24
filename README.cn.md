@@ -14,13 +14,13 @@ x install ccache
 
 ## 代码洞察
 
-合计: **97,938** 行代码（覆盖前 5 种语言、共 **202** 个文件）。
+合计: **97,939** 行代码（覆盖前 5 种语言、共 **202** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Cpp | 30,079 | 3,726 | 4,975 | 118 |
 | AssemblyGAS | 19,744 | 0 | 49 | 8 |
-| Bash | 9,856 | 1,025 | 2,476 | 61 |
+| Bash | 9,857 | 1,027 | 2,476 | 61 |
 | Assembly | 8,836 | 6 | 59 | 4 |
 | CHeader | 8,738 | 1,025 | 1,168 | 11 |
 
@@ -43,27 +43,27 @@ x install ccache
 ## 发布
 
 - **最新版本**: `v4.14.4` (2026-11-30)
-- **最近提交**: 2026-12-18
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 42 个
 
 ## 流行度
 
-- **Star**: 3,039 · **Fork**: 623 · **开放 issue**: 705 · **贡献者**: 213
+- **Star**: 3,040 · **Fork**: 624 · **开放 issue**: 705 · **贡献者**: 213
 
 ## 累计统计
 
-- **发布数**: 108 · **已合并 PR**: 530 · **开放 PR**: 32 · **已关闭 issue**: 650 · **开放 issue**: 55 · **提交数**: 5465
+- **发布数**: 108 · **已合并 PR**: 530 · **开放 PR**: 33 · **已关闭 issue**: 650 · **开放 issue**: 55 · **提交数**: 5468
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 2 | 17 | 1 | 3 | 21 |
-| last60d | 2026-10-24 | 2 | 16 | 20 | 9 | 5 | 65 |
-| 90d | 2026-09-24 | 4 | 26 | 24 | 14 | 6 | 102 |
-| last180d | 2026-06-26 | 5 | 39 | 30 | 34 | 12 | 201 |
-| 360d | 2025-12-28 | 13 | 64 | 31 | 65 | 15 | 350 |
-| last720d | 2025-01-02 | 20 | 91 | 31 | 103 | 23 | 636 |
+| 30d | 2026-11-24 | 1 | 2 | 18 | 1 | 3 | 24 |
+| last60d | 2026-10-25 | 2 | 16 | 21 | 9 | 5 | 68 |
+| 90d | 2026-09-25 | 4 | 26 | 25 | 14 | 6 | 105 |
+| last180d | 2026-06-27 | 5 | 39 | 31 | 34 | 12 | 204 |
+| 360d | 2025-12-29 | 13 | 64 | 32 | 65 | 15 | 353 |
+| last720d | 2025-01-03 | 20 | 91 | 32 | 101 | 23 | 638 |
 
 ## Release 资产
 
@@ -112,6 +112,25 @@ x install ccache
 | [ccache-4.14.4.tar.xz](https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz) | 560.1 KiB | `other` |
 | [ccache-4.14.4.tar.xz.minisig](https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz.minisig) | 315 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ccache) 上共有 **181** 个发行版报告此项目。**37** 个 ✅ 已是最新上游版本，**121** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.14.4` | ✅ latest |
+| Debian 14 | `4.14.3` | ⚠️ outdated |
+| Debian 13 | `4.11.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.12.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9.1` | ⚠️ outdated |
+| Arch | `4.14.1` | ⚠️ outdated |
+| Homebrew | `4.14.4` | ✅ latest |
+| Fedora rawhide | `4.14.4` | ✅ latest |
+| Nix unstable | `4.14.4` | ✅ latest |
+| Void | `4.14.1` | ⚠️ outdated |
+| Alpine edge | `4.13.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.14.4` | ✅ latest |
+
 ## 改进这些数据
 
 ccache 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ccache` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -121,4 +140,4 @@ ccache 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T07:15:41Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:19:03Z._
