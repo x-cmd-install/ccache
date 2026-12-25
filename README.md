@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,040 · **Forks**: 624 · **Open issues**: 705 · **Contributors**: 213
+- **Stars**: 3,041 · **Forks**: 625 · **Open issues**: 706 · **Contributors**: 213
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 33 · **Closed issues**: 650 · **Open issues**: 55 · **Commits**: 5468
+- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 33 · **Closed issues**: 650 · **Open issues**: 56 · **Commits**: 5468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 2 | 18 | 1 | 3 | 24 |
-| last60d | 2026-10-25 | 2 | 16 | 21 | 9 | 5 | 68 |
-| 90d | 2026-09-25 | 4 | 26 | 25 | 14 | 6 | 105 |
-| last180d | 2026-06-27 | 5 | 39 | 31 | 34 | 12 | 204 |
-| 360d | 2025-12-29 | 13 | 64 | 32 | 65 | 15 | 353 |
-| last720d | 2025-01-03 | 20 | 91 | 32 | 101 | 23 | 638 |
+| 30d | 2026-11-25 | 1 | 2 | 18 | 1 | 4 | 24 |
+| last60d | 2026-10-26 | 2 | 15 | 21 | 9 | 6 | 68 |
+| 90d | 2026-09-26 | 4 | 26 | 25 | 14 | 7 | 105 |
+| last180d | 2026-06-28 | 5 | 38 | 31 | 33 | 13 | 204 |
+| 360d | 2025-12-30 | 13 | 64 | 32 | 65 | 16 | 353 |
+| last720d | 2025-01-04 | 20 | 91 | 32 | 101 | 24 | 638 |
 
 ## Release assets
 
@@ -114,7 +114,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **181** distros on [repology.org](https://repology.org/project/ccache). **37** are ✅ on the latest upstream release, **121** are ⚠️ on an older version.
+Reported by **181** distros on [repology.org](https://repology.org/project/ccache). **38** are ✅ on the latest upstream release, **120** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -140,4 +140,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:02Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:25:28Z._
