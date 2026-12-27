@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,043 · **Forks**: 626 · **Open issues**: 706 · **Contributors**: 213
+- **Stars**: 3,044 · **Forks**: 627 · **Open issues**: 706 · **Contributors**: 213
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 34 · **Closed issues**: 650 · **Open issues**: 56 · **Commits**: 5468
+- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 36 · **Closed issues**: 650 · **Open issues**: 56 · **Commits**: 5468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 2 | 19 | 1 | 4 | 24 |
-| last60d | 2026-10-27 | 2 | 15 | 22 | 9 | 6 | 68 |
-| 90d | 2026-09-27 | 4 | 26 | 25 | 13 | 7 | 105 |
-| last180d | 2026-06-29 | 5 | 38 | 32 | 33 | 13 | 204 |
-| 360d | 2025-12-31 | 13 | 64 | 33 | 65 | 16 | 353 |
-| last720d | 2025-01-05 | 20 | 91 | 33 | 101 | 24 | 638 |
+| 30d | 2026-11-27 | 1 | 1 | 21 | 0 | 4 | 5 |
+| last60d | 2026-10-28 | 2 | 14 | 24 | 8 | 6 | 51 |
+| 90d | 2026-09-28 | 3 | 23 | 27 | 13 | 7 | 99 |
+| last180d | 2026-06-30 | 5 | 38 | 34 | 32 | 13 | 200 |
+| 360d | 2026-01-01 | 13 | 64 | 35 | 65 | 16 | 353 |
+| last720d | 2025-01-06 | 20 | 91 | 35 | 100 | 24 | 638 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:05:34Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:44:07Z._
