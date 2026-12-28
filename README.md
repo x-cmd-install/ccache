@@ -18,9 +18,9 @@ Total: **97,939** lines of code across **202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 30,079 | 3,726 | 4,975 | 118 |
+| Cpp | 30,079 | 2,099 | 4,975 | 118 |
 | AssemblyGAS | 19,744 | 0 | 49 | 8 |
-| Bash | 9,857 | 1,027 | 2,476 | 61 |
+| Bash | 9,857 | 1,012 | 2,476 | 61 |
 | Assembly | 8,836 | 6 | 59 | 4 |
 | CHeader | 8,738 | 1,025 | 1,168 | 11 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.14.4` (2026-11-30)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-27
 - **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 3,044 · **Forks**: 627 · **Open issues**: 706 · **Contributors**: 213
+- **Stars**: 3,046 · **Forks**: 627 · **Open issues**: 706 · **Contributors**: 214
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 530 · **Open PRs**: 36 · **Closed issues**: 650 · **Open issues**: 56 · **Commits**: 5468
+- **Releases**: 108 · **Merged PRs**: 531 · **Open PRs**: 35 · **Closed issues**: 652 · **Open issues**: 54 · **Commits**: 5473
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 1 | 21 | 0 | 4 | 5 |
-| last60d | 2026-10-28 | 2 | 14 | 24 | 8 | 6 | 51 |
-| 90d | 2026-09-28 | 3 | 23 | 27 | 13 | 7 | 99 |
-| last180d | 2026-06-30 | 5 | 38 | 34 | 32 | 13 | 200 |
-| 360d | 2026-01-01 | 13 | 64 | 35 | 65 | 16 | 353 |
-| last720d | 2025-01-06 | 20 | 91 | 35 | 100 | 24 | 638 |
+| 30d | 2026-11-28 | 1 | 2 | 20 | 1 | 3 | 10 |
+| last60d | 2026-10-29 | 2 | 15 | 23 | 9 | 5 | 56 |
+| 90d | 2026-09-29 | 3 | 24 | 26 | 14 | 6 | 104 |
+| last180d | 2026-07-01 | 5 | 39 | 33 | 33 | 12 | 205 |
+| 360d | 2026-01-02 | 13 | 65 | 34 | 66 | 15 | 358 |
+| last720d | 2025-01-07 | 20 | 92 | 34 | 101 | 23 | 640 |
 
 ## Release assets
 
@@ -121,4 +121,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:44:07Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:20Z._
