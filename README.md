@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,048 · **Forks**: 629 · **Open issues**: 707 · **Contributors**: 214
+- **Stars**: 3,049 · **Forks**: 629 · **Open issues**: 707 · **Contributors**: 214
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 531 · **Open PRs**: 37 · **Closed issues**: 652 · **Open issues**: 55 · **Commits**: 5473
+- **Releases**: 108 · **Merged PRs**: 531 · **Open PRs**: 36 · **Closed issues**: 652 · **Open issues**: 55 · **Commits**: 5473
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 22 | 1 | 4 | 10 |
-| last60d | 2026-10-31 | 2 | 15 | 25 | 9 | 6 | 56 |
-| 90d | 2026-10-01 | 3 | 23 | 27 | 14 | 7 | 104 |
-| last180d | 2026-07-03 | 5 | 39 | 35 | 33 | 13 | 205 |
-| 360d | 2026-01-04 | 13 | 65 | 36 | 66 | 16 | 358 |
-| last720d | 2025-01-09 | 20 | 92 | 36 | 100 | 24 | 640 |
+| 30d | 2026-12-01 | 0 | 1 | 20 | 1 | 4 | 10 |
+| last60d | 2026-11-01 | 2 | 15 | 24 | 9 | 6 | 56 |
+| 90d | 2026-10-02 | 3 | 22 | 26 | 13 | 7 | 104 |
+| last180d | 2026-07-04 | 5 | 39 | 34 | 33 | 13 | 205 |
+| 360d | 2026-01-05 | 13 | 65 | 35 | 65 | 16 | 358 |
+| last720d | 2025-01-10 | 20 | 92 | 35 | 100 | 24 | 640 |
 
 ## Release assets
 
@@ -114,7 +114,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **181** distros on [repology.org](https://repology.org/project/ccache). **38** are ✅ on the latest upstream release, **120** are ⚠️ on an older version.
+Reported by **181** distros on [repology.org](https://repology.org/project/ccache). **39** are ✅ on the latest upstream release, **119** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -123,7 +123,7 @@ Reported by **181** distros on [repology.org](https://repology.org/project/ccach
 | Debian 13 | `4.11.2` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `4.12.3` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `4.9.1` | ⚠️ outdated |
-| Arch | `4.14.3` | ⚠️ outdated |
+| Arch | `4.14.4` | ✅ latest |
 | Homebrew | `4.14.4` | ✅ latest |
 | Fedora rawhide | `4.14.4` | ✅ latest |
 | Nix unstable | `4.14.4` | ✅ latest |
@@ -140,4 +140,4 @@ Install metadata for ccache lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:30:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:45Z._
